@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CinePulse</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_stream">Stream</string>
+    <string name="nav_downloads">Offline</string>
+    <string name="nav_equalizer">Audio FX</string>
+</resources>

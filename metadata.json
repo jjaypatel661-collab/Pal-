@@ -1,0 +1,6 @@
+{
+  "name": "CinePulse",
+  "description": "High-bitrate HD/4K movie, MP4, MKV, and MP3 media player with volume boost, brightness gestures, online streaming, and offline downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
